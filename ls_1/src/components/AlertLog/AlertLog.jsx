@@ -9,5 +9,4 @@ import './Term.css'
     <button onClick={alert_txt}>alert</button>
     </>
   }
-
   export default AlertLog
